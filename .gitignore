@@ -1,0 +1,5 @@
+node_modules
+dist
+.env
+database-import.json
+.DS_Store

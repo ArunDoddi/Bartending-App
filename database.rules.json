@@ -1,0 +1,8 @@
+{
+  "rules": {
+    "drinks": {
+      ".read": true,
+      ".write": "auth != null"
+    }
+  }
+}

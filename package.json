@@ -1,0 +1,21 @@
+{
+  "name": "bartending-app",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "firebase:export-json": "node scripts/export-realtime-database-json.mjs"
+  },
+  "dependencies": {
+    "firebase": "^12.12.1",
+    "lucide-react": "latest",
+    "react": "latest",
+    "react-dom": "latest"
+  },
+  "devDependencies": {
+    "vite": "latest"
+  }
+}
